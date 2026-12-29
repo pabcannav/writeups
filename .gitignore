@@ -1,0 +1,10 @@
+# Estado local / caché de Obsidian
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/graph.json
+.obsidian/backups/
+.obsidian/plugins/*/data.json
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
